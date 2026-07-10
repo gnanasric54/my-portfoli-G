@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gnanasri C | Aspiring Software Engineer</title>
+<meta name="description" content="Portfolio of Gnanasri C — Aspiring Software Engineer, Full Stack Developer & AI Enthusiast.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Custom Cursor Glow ===== -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===== Preloader ===== -->
+<div class="preloader" id="preloader">
+  <div class="preloader-orbit">
+    <span></span><span></span><span></span>
+  </div>
+  <p class="preloader-text">GC</p>
+</div>
+
+<!-- ===== Navigation ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">Gnanasri<span>.</span>C</a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Hero / Home ===== -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="grid-overlay"></div>
+    <div class="floating-icons">
+      <i class="fa-brands fa-java fi"></i>
+      <i class="fa-brands fa-python fi"></i>
+      <i class="fa-brands fa-react fi"></i>
+      <i class="fa-brands fa-html5 fi"></i>
+      <i class="fa-solid fa-database fi"></i>
+      <i class="fa-brands fa-js fi"></i>
+    </div>
+  </div>
+
+  <div class="hero-container">
+    <div class="hero-text">
+      <p class="hero-eyebrow"><span class="dot-live"></span> Available for Opportunities</p>
+      <h1 class="hero-title">Hi, I'm <span class="gradient-text">Gnanasri C</span></h1>
+      <h2 class="hero-role">
+        <span id="typedText"></span><span class="cursor-blink">|</span>
+      </h2>
+      <p class="hero-desc">
+        Computer Science Engineering student crafting scalable applications
+        at the intersection of Full Stack Development and Artificial Intelligence.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="resume.pdf" download class="btn btn-primary">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-solid fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/gnanasri-c/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://leetcode.com/u/gnanasric54/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+        <a href="mailto:gnanasric54@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:9626211890" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="photo-ring">
+        <div class="photo-ring-glow"></div>
+        <img src="images/profile.jpg" alt="Gnanasri C" class="profile-photo" onerror="this.onerror=null;this.src='https://placehold.co/420x420/1a0b2e/c77dff?text=GC';">
+        <div class="orbit-badge badge-1"><i class="fa-brands fa-python"></i></div>
+        <div class="orbit-badge badge-2"><i class="fa-brands fa-java"></i></div>
+        <div class="orbit-badge badge-3"><i class="fa-brands fa-react"></i></div>
+        <div class="orbit-badge badge-4"><i class="fa-solid fa-fire-flame-curved"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+    <span>Scroll</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about" class="section">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">Get to know me</p>
+    <h2 class="section-title reveal">About <span class="gradient-text">Me</span></h2>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm a Computer Science Engineering student passionate about software development,
+          Artificial Intelligence, and Full Stack Development. Skilled in Java, Python, C, HTML, CSS,
+          JavaScript, React (Basic), Flutter, MySQL and Firebase. I enjoy building scalable applications
+          and continuously learning new technologies.
+        </p>
+        <p>
+          Whether it's building intelligent systems, crafting sleek user interfaces, or optimizing
+          backend logic, I love turning ideas into real, working products — one line of code at a time.
+        </p>
+
+        <div class="about-info-grid">
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <span class="info-label">Location</span>
+              <span class="info-value">Coimbatore, Tamil Nadu</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <span class="info-label">Email</span>
+              <span class="info-value">gnanasric54@gmail.com</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <span class="info-label">Phone</span>
+              <span class="info-value">+91 9626211890</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <span class="info-label">Degree</span>
+              <span class="info-value">B.E CSE, 2024–Present</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <i class="fa-solid fa-code stat-icon"></i>
+          <h3 class="counter" data-target="12">0</h3>
+          <p>Core Skills</p>
+        </div>
+        <div class="stat-card">
+          <i class="fa-solid fa-diagram-project stat-icon"></i>
+          <h3 class="counter" data-target="3">0</h3>
+          <p>AI Projects Built</p>
+        </div>
+        <div class="stat-card">
+          <i class="fa-solid fa-shield-halved stat-icon"></i>
+          <h3 class="counter" data-target="30">0</h3>
+          <p>Days Cybersecurity Internship</p>
+        </div>
+        <div class="stat-card">
+          <i class="fa-solid fa-star stat-icon"></i>
+          <h3 class="counter" data-target="7.6" data-decimal="true">0</h3>
+          <p>Current CGPA</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Skills ===== -->
+<section id="skills" class="section section-alt">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">What I work with</p>
+    <h2 class="section-title reveal">My <span class="gradient-text">Skills</span></h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-badge reveal" style="--i:0"><i class="fa-brands fa-java"></i><span>Java</span></div>
+      <div class="skill-badge reveal" style="--i:1"><i class="fa-brands fa-python"></i><span>Python</span></div>
+      <div class="skill-badge reveal" style="--i:2"><i class="fa-solid fa-c"></i><span>C</span></div>
+      <div class="skill-badge reveal" style="--i:3"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+      <div class="skill-badge reveal" style="--i:4"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+      <div class="skill-badge reveal" style="--i:5"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+      <div class="skill-badge reveal" style="--i:6"><i class="fa-brands fa-react"></i><span>React</span></div>
+      <div class="skill-badge reveal" style="--i:7"><i class="fa-solid fa-mobile-screen-button"></i><span>Flutter</span></div>
+      <div class="skill-badge reveal" style="--i:8"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
+      <div class="skill-badge reveal" style="--i:9"><i class="fa-solid fa-fire"></i><span>Firebase</span></div>
+      <div class="skill-badge reveal" style="--i:10"><i class="fa-solid fa-cloud"></i><span>Cloud Computing</span></div>
+      <div class="skill-badge reveal" style="--i:11"><i class="fa-solid fa-code"></i><span>VS Code</span></div>
+      <div class="skill-badge reveal" style="--i:12"><i class="fa-solid fa-palette"></i><span>Canva</span></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Education ===== -->
+<section id="education" class="section">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">Academic journey</p>
+    <h2 class="section-title reveal">My <span class="gradient-text">Education</span></h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="timeline-content">
+          <span class="timeline-year">2024 – Present</span>
+          <h3>B.E Computer Science and Engineering</h3>
+          <p class="timeline-org">SNS College of Engineering</p>
+          <p class="timeline-score">CGPA: 7.60</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"><i class="fa-solid fa-book"></i></div>
+        <div class="timeline-content">
+          <span class="timeline-year">HSC</span>
+          <h3>Higher Secondary Certificate</h3>
+          <p class="timeline-org">Sri Chaitanya Techno School</p>
+          <p class="timeline-score">Percentage: 75%</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"><i class="fa-solid fa-school"></i></div>
+        <div class="timeline-content">
+          <span class="timeline-year">SSLC</span>
+          <h3>Secondary School Leaving Certificate</h3>
+          <p class="timeline-org">Mount Zion CBSE</p>
+          <p class="timeline-score">Percentage: 70%</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Experience ===== -->
+<section id="experience" class="section section-alt">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">Where I've worked</p>
+    <h2 class="section-title reveal">My <span class="gradient-text">Experience</span></h2>
+
+    <div class="experience-card reveal">
+      <div class="experience-icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <div class="experience-body">
+        <div class="experience-head">
+          <h3>30-Day Cybersecurity Internship</h3>
+          <span class="experience-tag">InternPe</span>
+        </div>
+        <p>
+          Completed hands-on cybersecurity tasks, vulnerability analysis, and security concepts —
+          strengthening my understanding of secure application design and real-world threat handling.
+        </p>
+        <div class="experience-tags">
+          <span>Vulnerability Analysis</span>
+          <span>Security Concepts</span>
+          <span>Hands-on Tasks</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Projects ===== -->
+<section id="projects" class="section">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">Things I've built</p>
+    <h2 class="section-title reveal">My <span class="gradient-text">Projects</span></h2>
+
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-glow"></div>
+        <div class="project-icon"><i class="fa-solid fa-camera-retro"></i></div>
+        <h3>AI-Based Image &amp; Facial Recognition System</h3>
+        <p>Built using Python and OpenCV, focused on accuracy, privacy, and bias reduction in real-time recognition scenarios.</p>
+        <div class="project-tech">
+          <span>Python</span>
+          <span>OpenCV</span>
+          <span>AI</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-glow"></div>
+        <div class="project-icon"><i class="fa-solid fa-stethoscope"></i></div>
+        <h3>Clinova – AI Medical Assistant</h3>
+        <p>An AI assistant designed for symptom analysis and healthcare guidance, aimed at making preliminary medical insight more accessible.</p>
+        <div class="project-tech">
+          <span>AI</span>
+          <span>Healthcare</span>
+          <span>NLP</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-glow"></div>
+        <div class="project-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <h3>AI-Based Supply Chain Intelligence Platform</h3>
+        <p>Developed an AI-powered platform for supply chain optimization — analyzing market trends, demand, and supplier performance.</p>
+        <div class="project-tech">
+          <span>AI</span>
+          <span>Data Analysis</span>
+          <span>Optimization</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="section section-alt">
+  <div class="section-container">
+    <p class="section-eyebrow reveal">Let's connect</p>
+    <h2 class="section-title reveal">Get In <span class="gradient-text">Touch</span></h2>
+    <p class="contact-sub reveal">
+      I'm currently open to new opportunities, collaborations, and interesting conversations.
+      Feel free to reach out — I'll get back to you as soon as I can.
+    </p>
+
+    <div class="contact-grid">
+
+      <div class="contact-info reveal">
+        <a href="mailto:gnanasric54@gmail.com" class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <span class="info-label">Email</span>
+            <span class="info-value">gnanasric54@gmail.com</span>
+          </div>
+        </a>
+        <a href="tel:9626211890" class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <span class="info-label">Phone</span>
+            <span class="info-value">+91 9626211890</span>
+          </div>
+        </a>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <span class="info-label">Location</span>
+            <span class="info-value">Coimbatore, Tamil Nadu</span>
+          </div>
+        </div>
+        <a href="https://www.linkedin.com/in/gnanasri-c/" target="_blank" rel="noopener" class="contact-item">
+          <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+          <div>
+            <span class="info-label">LinkedIn</span>
+            <span class="info-value">gnanasri-c</span>
+          </div>
+        </a>
+        <a href="https://leetcode.com/u/gnanasric54/" target="_blank" rel="noopener" class="contact-item">
+          <div class="contact-icon"><i class="fa-solid fa-code"></i></div>
+          <div>
+            <span class="info-label">LeetCode</span>
+            <span class="info-value">gnanasric54</span>
+          </div>
+        </a>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" id="name" name="name" required placeholder=" ">
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" required placeholder=" ">
+            <label for="email">Your Email</label>
+          </div>
+        </div>
+        <div class="form-group">
+          <input type="text" id="subject" name="subject" required placeholder=" ">
+          <label for="subject">Subject</label>
+        </div>
+        <div class="form-group">
+          <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+          <label for="message">Your Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="footer-container">
+    <a href="#home" class="nav-logo">Gnanasri<span>.</span>C</a>
+    <p class="footer-tagline">Aspiring Software Engineer | Full Stack Developer | AI Enthusiast</p>
+
+    <div class="footer-socials">
+      <a href="https://www.linkedin.com/in/gnanasri-c/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://leetcode.com/u/gnanasric54/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+      <a href="mailto:gnanasric54@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="tel:9626211890" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+    </div>
+
+    <p class="footer-copy">&copy; <span id="year"></span> Gnanasri C. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ===== Back to Top ===== -->
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
